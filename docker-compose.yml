@@ -1,3 +1,7 @@
 services:
-  security-checker:
-    build: .
+  target-server:
+    build:
+      context: .
+      dockerfile: Dockerfile.target
+    ports:
+      - "8080:8080"
